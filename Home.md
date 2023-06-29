@@ -1,3 +1,7 @@
 Welcome to the 247-plotting wiki!
 
-Here are some detailed tutorials about the plotting scripts
+Here are some detailed tutorials about plotting:
+
+[Set up](https://github.com/hassonlab/247-plotting/wiki/set_up)
+
+
