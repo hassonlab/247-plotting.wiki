@@ -1,7 +1,3 @@
-Welcome to the 247-plotting wiki!
+[1. Setting up](https://github.com/hassonlab/247-plotting/wiki/Set-up)
 
-Here are some detailed tutorials about plotting:
-
-[Set up](https://github.com/hassonlab/247-plotting/wiki/Set-up)
-
-[Encoding](https://github.com/hassonlab/247-plotting/wiki/Encoding)
+[2. Encoding](https://github.com/hassonlab/247-plotting/wiki/Encoding)
