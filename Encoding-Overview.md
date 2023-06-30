@@ -50,9 +50,26 @@ LAG_TK_LABLS := --lag-tick-labels -300 -60 -30 {-10..10..2} 30 60 300
 
 - __`PLT_PARAMS`__: Other plot parameters
   - __`--lc-by`__: Line color by (Choose what lines colors are decided by)(labels or keys)
+  Note: if `--lc_by = labels`, order formats by: glove (blue), gpt2 (orange), bbot decoder (green), fourth label (red)
   - __`--ls-by`__: Line style by (Choose what line styles are decided by)(labels of keys)
   - __`--split`__ *(optional)*: Split Direction, if any (Choose how plots are split)(horizontal or vertical)
   - __`--split-by`__ *(optional)*: Split by, if any (Choose how lines are split into plots)(labels or keys)(Only effective when __`--split`__ is not empty)
 
 ```
+# Podcast plots
+PLT_PARAMS := --lc-by labels --ls-by keys # plot for just one key
+
+# Usual 247 plots with prod/comp split
+PLT_PARAMS := --lc-by labels --ls-by keys --split horizontal --split-by keys # plot for prod+comp
+```
+
+- __`Y_LIMIT`__: y-axis limits (ymin ymax)(for individual electrode plots)
+```
+Y_LIMIT := 0 0.3 # from -0.05 to 0.35
+Y_LIMIT := 0 # automatically takes max and min from the encoding results
+```
+- __`FIG_SZ`__: figure size (width height)
+```
+FIG_SZ:= 15 6
+FIG_SZ:= 18 6
 ```
