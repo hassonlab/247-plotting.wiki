@@ -1,7 +1,9 @@
-[1. Folder Structure](https://github.com/hassonlab/247-plotting/wiki/Folder-Structure)
+### Set up
+- [Folder Structure](https://github.com/hassonlab/247-plotting/wiki/Folder-Structure)
 
-[2. Setting up](https://github.com/hassonlab/247-plotting/wiki/Set-up)
+- [Link data/sync data](https://github.com/hassonlab/247-plotting/wiki/Set-up)
 
-[3. Encoding Arguments](https://github.com/hassonlab/247-plotting/wiki/Encoding-Arguments)
+### Encoding
+- [Encoding Arguments](https://github.com/hassonlab/247-plotting/wiki/Encoding-Arguments)
 
-[4. Encoding Example](https://github.com/hassonlab/247-plotting/wiki/Encoding)
+- [Encoding Example](https://github.com/hassonlab/247-plotting/wiki/Encoding)
