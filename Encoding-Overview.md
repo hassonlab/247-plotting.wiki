@@ -1,4 +1,58 @@
-There are several scripts used for encoding plots in this repo. All those scripts are different variants of the original encoding plotting script. They should all share similar arguments when running `Makefile` commands
+There are several scripts used for encoding plots in this repo. All those scripts are different variants of the original encoding plotting script and have slightly different functionalities. They should all share similar arguments when running `Makefile` commands
 
+Here is a full list of arguments used for encoding plots
 
+- __`LAGS_PLT`__: lags to plot (should be the same as the data files from encoding)
 
+```
+# Common Values
+LAGS_PLT := {-10000..10000..25} # lag10k-25
+LAGS_PLT := {-2000..2000..25} # lag2k-25
+LAGS_PLT := {-5000..5000..25} # lag5k-25
+```
+- __`LAGS_SHOW`__: lags to show in plot (lags that we want to plot, could be all or part of __`LAGS_PLT`__)
+- __`X_VALS_SHOW`__: x-values for those lags we want to plot (should be the same length as __`LAGS_SHOW`__) \
+  (for regular encoding, __`X_VALS_SHOW`__ should be the same as __`LAGS_SHOW`__) \
+  (for concatenated lags, __`X_VALS_SHOW`__ might be different from __`LAGS_SHOW`__, for instance if we want to plot lags [-30k, -10k, -5k\~5k, 10k, 30k], a reasonable __`X_VALS_SHOW`__ could be [-7k,-6k, -5k~5k, 6k, 7k])
+- __`LAG_TKS`__ *(optional)*: lag ticks (tick marks to show on the x-axis)
+- __`LAT_TK_LABLS`__ *(optional)*: lag tick labels (tick mark lables to show on the x-axis) (should be the same length as __`LAG_TKS`__)
+
+```
+# Vanilla encoding
+LAGS_SHOW := $(LAGS_PLT)
+X_VALS_SHOW := $(LAGS_SHOW)
+LAG_TKS := 
+LAG_TK_LABLS :=
+```
+```
+# Zoomed-in encoding (from -2s to 2s)
+LAGS_SHOW := {-2000..2000..25}
+X_VALS_SHOW := {-2000..2000..25}
+LAG_TKS := 
+LAG_TK_LABLS :=
+```
+```
+# Plotting for type Quardra (four different concatenated lags for 247)
+LAGS_PLT := {-300000..-150000..50000} -120000 -90000 {-60000..-20000..10000} {-10000..10000..25} {20000..60000..10000} 90000 120000 {150000..300000..50000}
+LAGS_SHOW := $(LAGS_PLT)
+X_VALS_SHOW := {-28000..-16000..2000} {-15000..-12000..1000} {-10000..10000..25} {12000..15000..1000} {16000..28000..2000}
+LAG_TKS := --lag-ticks {-28..28..2}
+LAG_TK_LABLS := --lag-tick-labels -300 -250 -200 -150 -120 -90 -60 -40 -20 {-10..10..2} 20 40 60 90 120 150 200 250 300
+```
+```
+# Plotting for type Final (final plots for 247) 
+LAGS_PLT := {-300000..-150000..50000} -120000 -90000 {-60000..-20000..10000} {-10000..10000..25} {20000..60000..10000} 90000 120000 {150000..300000..50000}
+LAGS_SHOW := -300000 -60000 -30000 {-10000..10000..25} 30000 60000 300000
+X_VALS_SHOW := -16000 -14000 -12000 {-10000..10000..25} 12000 14000 16000
+LAG_TKS := --lag-ticks {-16..16..2}
+LAG_TK_LABLS := --lag-tick-labels -300 -60 -30 {-10..10..2} 30 60 300
+```
+
+- __`PLT_PARAMS`__: Other plot parameters
+  - __`--lc-by`__: Line color by (Choose what lines colors are decided by)(labels or keys)
+  - __`--ls-by`__: Line style by (Choose what line styles are decided by)(labels of keys)
+  - __`--split`__ *(optional)*: Split Direction, if any (Choose how plots are split)(horizontal or vertical)
+  - __`--split-by`__ *(optional)*: Split by, if any (Choose how lines are split into plots)(labels or keys)(Only effective when __`--split`__ is not empty)
+
+```
+```
