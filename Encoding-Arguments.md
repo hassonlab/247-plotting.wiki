@@ -50,6 +50,7 @@ LAG_TK_LABLS := --lag-tick-labels -300 -60 -30 {-10..10..2} 30 60 300
 
 - __`PLT_PARAMS`__: Other plot parameters
   - __`--lc-by`__: Line color by (Choose what lines colors are decided by)(labels or keys)
+  
   Note: if `--lc_by = labels`, order formats by: glove (blue), gpt2 (orange), bbot decoder (green), fourth label (red)
   - __`--ls-by`__: Line style by (Choose what line styles are decided by)(labels of keys)
   - __`--split`__ *(optional)*: Split Direction, if any (Choose how plots are split)(horizontal or vertical)
@@ -81,7 +82,12 @@ FIG_SZ:= 18 6
   - Leave __`SIG_FN`__ empty to plot all electrodes
 
 ```
+# Google's newest sig test
 SIG_FN_DIR := 'data/plotting/sig-elecs/20230510-tfs-sig-file'
+
+# Plot all electrodes
 SIG_FN := 
+
+# glove sig list for four subjects
 SIG_FN := --sig-elec-file tfs-sig-file-glove-625-comp.csv tfs-sig-file-glove-625-prod.csv tfs-sig-file-glove-676-comp.csv tfs-sig-file-glove-676-prod.csv tfs-sig-file-glove-7170-comp.csv tfs-sig-file-glove-7170-prod.csv tfs-sig-file-glove-798-comp.csv tfs-sig-file-glove-798-prod.csv
 ```
