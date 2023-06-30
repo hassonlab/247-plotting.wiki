@@ -14,6 +14,8 @@ For first time setting up, run `link-data` in terminal. This will create folder 
 │   │     
 │   └───plotting
 │   
+└───old-scripts
+│   
 └───results
 │   │
 │   └───figures
