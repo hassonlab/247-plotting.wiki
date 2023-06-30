@@ -2,4 +2,4 @@
 
 [2. Setting up](https://github.com/hassonlab/247-plotting/wiki/Set-up)
 
-[3. Encoding](https://github.com/hassonlab/247-plotting/wiki/Encoding)
+[3. Encoding](https://github.com/hassonlab/247-plotting/wiki/Encoding-Overview)
