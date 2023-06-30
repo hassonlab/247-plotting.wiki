@@ -8,6 +8,8 @@
 
 - [Encoding Example](https://github.com/hassonlab/247-plotting/wiki/Encoding)
 
-- [Encoding-Twosplit Example](https://github.com/hassonlab/247-plotting/wiki/Encoding-Twosplit)
+- Other encoding
+  - [Encoding-Layers Example](https://github.com/hassonlab/247-plotting/wiki/Encoding-Layers)
+  - [Encoding-Twosplit Example](https://github.com/hassonlab/247-plotting/wiki/Encoding-Twosplit)
 
 ### Brainmap
