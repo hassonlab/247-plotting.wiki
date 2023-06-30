@@ -1,4 +1,4 @@
-### Set up
+### Set Up
 - [Folder Structure](https://github.com/hassonlab/247-plotting/wiki/Folder-Structure)
 
 - [Set Up](https://github.com/hassonlab/247-plotting/wiki/Set-up)
@@ -7,3 +7,7 @@
 - [Encoding Arguments](https://github.com/hassonlab/247-plotting/wiki/Encoding-Arguments)
 
 - [Encoding Example](https://github.com/hassonlab/247-plotting/wiki/Encoding)
+
+- [Encoding-Twosplit Example](https://github.com/hassonlab/247-plotting/wiki/Encoding-Twosplit)
+
+### Brainmap
