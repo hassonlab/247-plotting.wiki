@@ -1,6 +1,28 @@
-
-
+# Overview
 Like all 247 repos, 247-plotting should consists mainly of `data`, `results` and `scripts` (also `old-scripts`).
+
+```
+247-plotting
+│   Makefile
+│   README.md
+│
+└───data
+│   │
+│   └───encoding
+│   │     
+│   └───pickling
+│   │     
+│   └───plotting
+│   
+└───old-scripts
+│   
+└───results
+│   │
+│   └───figures
+│   
+└───scripts
+```
+
 
 # Data
 The __`data`__ folder contains data files needed for all kinds of plotting. It includes encoding results, pickling results, and other plotting files
@@ -33,7 +55,7 @@ This folder should contain all plotting related data files
   - `example_electrodes.csv`: list of example electrodes needed for figures
 
 # Results
-The __`results`__ folder contains results, in the forms of pdf, png, svg, and others. The default path for pdf files is `results/figures/`
+The __`results`__ folder contains results, in the forms of pdf, png, svg, and others. The default path for pdf files is __`results/figures/`__
 
 # Scripts
 The __`scripts`__ folder contains scripts and notebooks used to produce plots.
