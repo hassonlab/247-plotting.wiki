@@ -4,7 +4,7 @@ Makefile target: __`plot-encoding-layers`__
 
 This is the plotting script for layer encoding results. It can plot different line colors, line styles, horizontal __or__ vertical subplots. Given a datum, it also can plot averaged heatmaps (x is lags and y is layers), averaged scatter plot (x is layers and y is averaged max correlation), and scatter plot (x is lags and argmax per electrode, while y is layers)
 
-When plotting encoding, besides the usual arguments, you need to provide a list of `formats`, each would be a string representing a filepath. These formats would be the encoding results you want to plot. You also need to provide a list of `labels`, one label for each format. For the layer plotting, you don't need to provide each layer as `format` and `label`. Instead, just provide the general `format` for each patient` and the list of layers.
+When plotting encoding layers, besides the usual arguments, you need to provide a list of `formats`, each would be a string representing a filepath. These formats would be the encoding results you want to plot. You also need to provide a list of `labels`. For the layer plotting, you don't need to provide each layer as `format` and `label`. Instead, just provide the general `format` for each patient` and the list of layers.
 
 For `color`, provide a colormap to use. Default is 'viridis'.
 
