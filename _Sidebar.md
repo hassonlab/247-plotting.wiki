@@ -3,7 +3,7 @@
 
 - [Set Up](https://github.com/hassonlab/247-plotting/wiki/Set-up)
 
-### Encoding
+### Encoding Plots
 - [Encoding Arguments](https://github.com/hassonlab/247-plotting/wiki/Encoding-Arguments)
 
 - [Encoding Example](https://github.com/hassonlab/247-plotting/wiki/Encoding)
