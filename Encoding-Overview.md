@@ -73,3 +73,15 @@ Y_LIMIT := 0 # automatically takes max and min from the encoding results
 FIG_SZ:= 15 6
 FIG_SZ:= 18 6
 ```
+
+- __`SIG_FN_DIR`__: significant electrode file directory
+- __`SIG_FN`__: significant electrode files
+  - When providing sig elec files, provide them in the (sid keys) combination order. For instance, if `sid = 625 676` and `keys = comp prod`, then sig elec files should be in this order: (625 comp) (625 prod) (676 comp) (676 prod)
+  - The number of sig elec files should equal to # of sid * # of keys or 0
+  - Leave __`SIG_FN`__ empty to plot all electrodes
+
+```
+SIG_FN_DIR := 'data/plotting/sig-elecs/20230510-tfs-sig-file'
+SIG_FN := 
+SIG_FN := --sig-elec-file tfs-sig-file-glove-625-comp.csv tfs-sig-file-glove-625-prod.csv tfs-sig-file-glove-676-comp.csv tfs-sig-file-glove-676-prod.csv tfs-sig-file-glove-7170-comp.csv tfs-sig-file-glove-7170-prod.csv tfs-sig-file-glove-798-comp.csv tfs-sig-file-glove-798-prod.csv
+```
