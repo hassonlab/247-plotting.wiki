@@ -1,4 +1,4 @@
-### [Overview](https://github.com/hassonlab/247-plotting/wiki/Overview)
+### [File Structure](https://github.com/hassonlab/247-plotting/wiki/File-Structure)
 - [Data](https://github.com/hassonlab/247-plotting/wiki/Data)
 - [Scripts](https://github.com/hassonlab/247-plotting/wiki/Scripts)
 - [Old Scripts](https://github.com/hassonlab/247-plotting/wiki/Old-Scripts)
