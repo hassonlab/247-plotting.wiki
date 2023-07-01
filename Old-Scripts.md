@@ -1,25 +1,42 @@
 
 The __`old-scripts`__ folder contains previous plotting scripts that are not currently used.
 
-- `tfsemb_content-words.py`: Plot histograms of content words based on predictions
+- __`tfsemb_content-words.py`__: Plot histograms of content words based on predictions
 
-- `tfsemb_cosine-distance.py`: Plots scatter plot for cosine distance between consecutive words
+- __`tfsemb_cosine-distance.py`__: Plots scatter plot for cosine distance between consecutive words
 
-- `tfsenc_0shot-sig-test.py`: Script used for 0shot encoding plots with sig-test asterisks
+- __`tfsenc_0shot-sig-test.py`__: Script used for 0shot encoding plots with sig-test asterisks
 
-- `tfsenc_brain.py`: Old script used to generate txts combining coordinate files and encoding results
+- __`tfsenc_brain.py`__: Old script used to generate txts combining coordinate files and encoding results
 
-- `tfsenc_sig-test.py`: Used for some experimental sig test using mixed gaussian
+- __`tfsenc_sig-test.py`__: Used for some experimental sig test using mixed gaussian
 
-- `tfsenc_uriplots2.py`: Used to aggregate results and generate some files for Uri's grant (2022-09)
+  Old Command:
+```
+# SP := 1
 
-- `tfspkl_word-gap.py`: Used to plot histograms of word length and word gap for whole datum/conversation based on the label pickle
+# sig-test:
+# 	rm -f results/figures/*
+# 	python scripts/sig_test.py \
+# 		--sid 676 \
+# 		--formats \
+# 			'results/tfs/625-676/kw-tfs-full-676-glove50-lag10-25/kw-200ms-all-676/*_%s.csv' \
+# 		--labels glove \
+# 		--keys prod comp \
+# 		--values $(LAGS) \
+# 		$(SIG_FN) \
+# 		--sig-percents $(SP)
+```
 
-- `tfsplt_brainmap.m`: Old Matlab brainmap code version 1 (one color bar)
-- `tfsplt_brainmap2.m`: Old Matlab brainmap code version 2 (two color bars)
-- `tfsplt_brainmap3.m`: Old Matlab brainmap code version 3
+- __`tfsenc_uriplots2.py`__: Used to aggregate results and generate some files for Uri's grant (2022-09)
 
-- `tfsplt_encoding-eric.py`: encoding script trying to replicate Eric's paper results, also contains old code for layer and context heatmaps for Harsha
+- __`tfspkl_word-gap.py`__: Used to plot histograms of word length and word gap for whole datum/conversation based on the label pickle
+
+- __`tfsplt_brainmap.m`__: Old Matlab brainmap code version 1 (one color bar)
+- __`tfsplt_brainmap2.m`__: Old Matlab brainmap code version 2 (two color bars)
+- __`tfsplt_brainmap3.m`__: Old Matlab brainmap code version 3
+
+- __`tfsplt_encoding-eric.py`: encoding script trying to replicate Eric's paper results, also contains old code for layer and context heatmaps for Harsha
 
   Old Command:
 ```
@@ -42,10 +59,6 @@ plot_layers:
 		--outfile results/figures/625-ericplots-bbot.pdf
 ```
 
-</details>
-  Comes with this command
+- __`tfsplt_encoding-eric2.py`__: encoding script trying to replicate Eric's paper results, also contains Eric's brain area plots
 
-
-- `tfsplt_encoding-eric2.py`: encoding script trying to replicate Eric's paper results, also contains Eric's brain area plots
-
-- `tfsplt_encoding-old.py`: Old main encoding script. Had an option to order electrode by a sig-elec list if there is only one list
+- __`tfsplt_encoding-old.py`__: Old main encoding script. Had an option to order electrode by a sig-elec list if there is only one list
