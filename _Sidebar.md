@@ -12,7 +12,7 @@
 
 - [Encoding with Example](https://github.com/hassonlab/247-plotting/wiki/Encoding)
 
-- [Other Encoding](https://github.com/hassonlab/247-plotting/wiki/Other-Encoding)
+- [Encoding Variants](https://github.com/hassonlab/247-plotting/wiki/Other-Encoding)
   - [Encoding-Layers Example](https://github.com/hassonlab/247-plotting/wiki/Encoding-Layers)
   - [Encoding-Twosplit Example](https://github.com/hassonlab/247-plotting/wiki/Encoding-Twosplit)
 
