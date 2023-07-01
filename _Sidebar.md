@@ -1,4 +1,4 @@
-### Set Up
+### [Overview](https://github.com/hassonlab/247-plotting/wiki/Overview)
 - [Folder Structure](https://github.com/hassonlab/247-plotting/wiki/Folder-Structure)
 
 - [Set Up](https://github.com/hassonlab/247-plotting/wiki/Set-up)
