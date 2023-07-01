@@ -1,5 +1,5 @@
 ### [Overview](https://github.com/hassonlab/247-plotting/wiki/Overview)
-- [Folder Structure](https://github.com/hassonlab/247-plotting/wiki/Folder-Structure)
+- [Data and Results](https://github.com/hassonlab/247-plotting/wiki/Data-and-Results)
 
 - [Set Up](https://github.com/hassonlab/247-plotting/wiki/Set-up)
 
