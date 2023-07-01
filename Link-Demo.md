@@ -7,4 +7,6 @@ link-demo:
 	rsync -rav /projects/HASSON/247/ken-encoding/demo/* data/encoding/tfs/
 ```
 
-and running `make link-demo` in the terminal. It might take a while as there are quite a lot of results used for demo.
+and running `make link-demo` in the terminal. 
+
+The demos are used for the several encoding examples. It might take a while to to sync as there are quite a lot of results used for demo.
