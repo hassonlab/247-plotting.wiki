@@ -9,4 +9,4 @@ link-demo:
 
 and running `make link-demo` in the terminal. 
 
-The demos are used for the several encoding examples. It might take a while to to sync as there are quite a lot of results used for demo.
+The demos are used for the several encoding examples. It might take a while to to sync as there are quite a lot of encoding results used.
