@@ -27,6 +27,3 @@ This folder should contain all plotting related data files
   - `brainmap/ch2_template_mni_lh_pial.mat`: average left hemisphere brain mat file
   - `encoding_results/`: all relevant encoding results
   - `example_electrodes.csv`: list of example electrodes needed for figures
-
-# Results
-The __`results`__ folder contains results, in the forms of pdf, png, svg, and others. The default path for pdf files is __`results/figures/`__
