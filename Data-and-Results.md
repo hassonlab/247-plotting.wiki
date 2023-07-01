@@ -1,29 +1,3 @@
-# Overview
-Like all 247 repos, 247-plotting should consists mainly of `data`, `results` and `scripts` (also `old-scripts`).
-
-```
-247-plotting
-│   Makefile
-│   README.md
-│
-└───data
-│   │
-│   └───encoding
-│   │     
-│   └───pickling
-│   │     
-│   └───plotting
-│   
-└───old-scripts
-│   
-└───results
-│   │
-│   └───figures
-│   
-└───scripts
-```
-
-
 # Data
 The __`data`__ folder contains data files needed for all kinds of plotting. It includes encoding results, pickling results, and other plotting files
 
