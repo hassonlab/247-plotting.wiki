@@ -1,6 +1,8 @@
 ### [Overview](https://github.com/hassonlab/247-plotting/wiki/Overview)
-- [Data and Results](https://github.com/hassonlab/247-plotting/wiki/Data-and-Results)
-
+- [Data](https://github.com/hassonlab/247-plotting/wiki/Data)
+- [Scripts](https://github.com/hassonlab/247-plotting/wiki/Scripts)
+- [Old Scripts](https://github.com/hassonlab/247-plotting/wiki/Old-Scripts)
+- [Results](https://github.com/hassonlab/247-plotting/wiki/Results)
 - [Set Up](https://github.com/hassonlab/247-plotting/wiki/Set-up)
 
 ### Encoding Plots
