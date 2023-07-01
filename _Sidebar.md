@@ -5,6 +5,7 @@
 - [Results](https://github.com/hassonlab/247-plotting/wiki/Results)
 
 ### [Set Up](https://github.com/hassonlab/247-plotting/wiki/Set-up)
+- [Link Demo](https://github.com/hassonlab/247-plotting/wiki/Link-Demo)
 
 ### Encoding Plots
 - [Encoding Arguments](https://github.com/hassonlab/247-plotting/wiki/Encoding-Arguments)
