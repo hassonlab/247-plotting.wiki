@@ -1,9 +1,9 @@
-Welcome to the 247-plotting wiki!
+Welcome to the 247-plotting wiki! Follow along with the sections on the right to learn more about plotting.
 
-For a more detailed explanation about the file structure of the repo, check out [File Structure](https://github.com/hassonlab/247-plotting/wiki/File-Structure)
+For a more detailed explanation about the file structure of the repo, check out __File Structure__
 
-To get started, check out [Set Up](https://github.com/hassonlab/247-plotting/wiki/Set-Up)
+To get started, check out __Set Up__
 
-For more about encoding plots, check out Encoding Plots()
+To learn more about encoding plots, check out __Encoding Plots__
 
-For more about brainmaps, check out Brainmaps()
+To learn more about brainmaps, check out __Brain Maps__
