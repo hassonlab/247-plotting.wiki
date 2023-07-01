@@ -1,4 +1,4 @@
-# Scripts
+
 The __`scripts`__ folder contains scripts and notebooks used to produce plots.
 
 #### Plotting Related Scripts
