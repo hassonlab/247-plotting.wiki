@@ -21,6 +21,31 @@ The __`old-scripts`__ folder contains previous plotting scripts that are not cur
 
 - `tfsplt_encoding-eric.py`: encoding script trying to replicate Eric's paper results, also contains old code for layer and context heatmaps for Harsha
 
+  Old Command:
+```
+# HAS_CTX := --has-ctx
+SIG_ELECS := --sig-elecs
+
+CONDS := all correct incorrect
+CONDS := all flip
+
+plot_layers:
+	rm -f results/figures/*
+	python scripts/tfsplt_layer.py \
+		--sid 625 \
+		--layer-num 16 \
+		--top-dir results/tfs/bbot-layers-625 \
+		--modes comp prod \
+		--conditions $(CONDS) \
+		$(HAS_CTX) \
+		$(SIG_ELECS) \
+		--outfile results/figures/625-ericplots-bbot.pdf
+```
+
+</details>
+  Comes with this command
+
+
 - `tfsplt_encoding-eric2.py`: encoding script trying to replicate Eric's paper results, also contains Eric's brain area plots
 
 - `tfsplt_encoding-old.py`: Old main encoding script. Had an option to order electrode by a sig-elec list if there is only one list
