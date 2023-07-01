@@ -36,7 +36,7 @@ The __`old-scripts`__ folder contains previous plotting scripts that are not cur
 - __`tfsplt_brainmap2.m`__: Old Matlab brainmap code version 2 (two color bars)
 - __`tfsplt_brainmap3.m`__: Old Matlab brainmap code version 3
 
-- __`tfsplt_encoding-eric.py`: encoding script trying to replicate Eric's paper results, also contains old code for layer and context heatmaps for Harsha
+- __`tfsplt_encoding-eric.py`__: encoding script trying to replicate Eric's paper results, also contains old code for layer and context heatmaps for Harsha
 
   Old Command:
 ```
