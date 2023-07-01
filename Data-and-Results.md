@@ -1,4 +1,4 @@
-# Data
+
 The __`data`__ folder contains data files needed for all kinds of plotting. It includes encoding results, pickling results, and other plotting files
 
 
@@ -6,7 +6,7 @@ The __`data`__ folder contains data files needed for all kinds of plotting. It i
 - The __`data/encoding`__ folder is linked to your `247-encoding/results` folder and contains all encoding results, so all 247 results should be in `data/encoding/tfs`
 - The __`data/plotting`__ folder is copied from `/projects/HASSON/247/plotting`. It is not linked because we don't want to accidentally overwirte the projects folder.
 
-#### `/projects/HASSON/247/plotting/` folder structure
+### `/projects/HASSON/247/plotting/` folder structure
 This folder should contain all plotting related data files
 
 - __`brainplot/`__ contains files related for making brainmaps
