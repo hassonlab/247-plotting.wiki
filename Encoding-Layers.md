@@ -23,7 +23,7 @@ LAG_TK_LABLS :=
 Y_LIMIT := 0
 FIG_SZ:= 18 6
 SIG_FN_DIR := 'data/plotting/sig-elecs/20230413-whisper-paper'
-SIG_FN := --sig-elec-file tfs-sig-file-%s-whisper-de-best-0.01-comp.csv tfs-sig-file-%s-whisper-de-best-0.01-prod.csv
+SIG_FN := --sig-elec-file tfs-sig-file-%s-whisper-en-last-0.01-comp.csv tfs-sig-file-%s-whisper-en-last-0.01-prod.csv
 ```
 ```
 plot-encoding-layers:
