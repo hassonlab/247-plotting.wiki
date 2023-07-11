@@ -1,4 +1,4 @@
-Here is a full list of arguments used for encoding plots
+Here is a full list of arguments used for encoding plots:
 
 ___
 ### sid
