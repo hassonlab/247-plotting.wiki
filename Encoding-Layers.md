@@ -31,10 +31,7 @@ plot-encoding-layers:
 	python scripts/tfsplt_encoding-layers.py \
 		--sid 625 676 7170 798 \
 		--formats \
-			'data/encoding/tfs/20230520-whisper-medium/kw-tfs-full-625-whisper-medium.en-encoder-lag5k-25-all-%s/*/*_%s.csv' \
-			'data/encoding/tfs/20230520-whisper-medium/kw-tfs-full-676-whisper-medium.en-encoder-lag5k-25-all-%s/*/*_%s.csv' \
-			'data/encoding/tfs/20230520-whisper-medium/kw-tfs-full-7170-whisper-medium.en-encoder-lag5k-25-all-%s/*/*_%s.csv' \
-			'data/encoding/tfs/20230520-whisper-medium/kw-tfs-full-798-whisper-medium.en-encoder-lag5k-25-all-%s/*/*_%s.csv' \
+			'/projects/HASSON/247/ken-encoding/demo/20230520-whisper-medium/kw-tfs-full-%s-whisper-medium.en-encoder-lag5k-25-all-%s/*/*_%s.csv' \
 		--labels $(shell seq 0 24) \
 		--colors viridis \
 		--keys comp prod \
