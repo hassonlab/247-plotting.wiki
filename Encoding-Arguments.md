@@ -132,3 +132,5 @@ Y_LIMIT := 0 # automatically takes max and min from the encoding results
 FIG_SZ:= 15 6
 FIG_SZ:= 18 6
 ```
+- __`outfile`__: the name of the pdf to store plotting results
+
