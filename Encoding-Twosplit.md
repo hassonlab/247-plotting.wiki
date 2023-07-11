@@ -6,11 +6,11 @@ Makefile target: __`plot-encoding-twosplit`__
 
 This is the plotting script for encoding results with two splits. It can plot different line colors, line styles, horizontal and vertical subplots.
 
-When plotting encoding two-split, You also need to provide a list of `keys`, the same length as `formats`. Each `key` should contain three parts/labels for different types of labeling. The first part should always be `comp` or `prod`. The second and third part can be whatever
+When plotting encoding two-split, You also need to provide a list of `keys`, the same length as `formats`. Each `key` should contain three parts/labels for different types of labeling. __The first part should always be `comp` or `prod`__. The second and third part can be whatever
 
-For `--lc-by` and `--ls-by`, provide an integer, which is the index of the key. For instance, if you provide `--lc-by 0`, the encoding plot lines are colored by the first part/label of the `key`.
+For `--lc-by` and `--ls-by`, provide an integer from 0 to 2, which is the index of the key. For instance, if you provide `--lc-by 0`, the encoding plot lines are colored by the first part/label of the `key`.
 
-For `--split-hor` and `--split-ver`, provide an integer, which is the index of the key. For instance, if you provide `--split-hor 1`, the encoding plots are split horizontally by the second part/label of the `key`.
+For `--split-hor` and `--split-ver`, provide an integer from 0 to 2, which is the index of the key. For instance, if you provide `--split-hor 1`, the encoding plots are split horizontally by the second part/label of the `key`.
 
 
 ___
