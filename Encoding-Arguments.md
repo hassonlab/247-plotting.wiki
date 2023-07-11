@@ -1,4 +1,21 @@
-There are several scripts used for encoding plots in this repo. All those scripts are different variants of the original encoding plotting script and have slightly different functionalities. They should all share similar arguments when running `Makefile` commands
+There are several scripts used for encoding plots in this repo. Each script produces different variants of encoding plotting, but they should share similar arguments when running `Makefile` commands
+
+___
+### Encoding Variants
+
+- __`tfsplt_encoding.py`:__ For most encoding, each line corresponds to a label and a key. `keys` is usually comprehension and/or production, while `labels` can be whatever (for instance, embedding type). The encoding script has the ability to assign different line styles/colors based on `labels` or `keys`. It also has the ability to split horizontally or vertically by `labels` or `keys`.
+
+- __`tfsplt_encoding-layers.py`:__ For encoding layers, `labels` is set to different layers automatically and line colors is automatically set to `labels`
+
+- __`tfsplt_encoding-twosplit.py`:__ For some encoding, each line is tied to two labels and a key. For instance, `keys` will be comprehension and/or production, `labels1` will be embedding type (GloVe, GPT-2, Whisper), and `labels3` will be probable/improbable. In this case, we need the plot to be able to split horizontally and vertically.
+
+
+
+___
+### Formats
+The encoding results folder is specified in the __`formats`__ argument. Each format is an encoding results folder.
+
+
 
 Here is a full list of arguments used for encoding plots
 
