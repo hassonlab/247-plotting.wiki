@@ -16,7 +16,7 @@ The encoding results folders are specified as a list.
 
 A typical format could look like this: `'data/encoding/tfs/kw-tfs-full-625-glove50-lag10k-25/*/*_%s.csv'`. Inside the encoding script, we will search for files with paths that fits this format. The format filepath can be either relative or absolute. The `%s` in the format is a placeholder, meaning we can replace them later in the script. Here, we usually replace them with `keys` (either `comp` or `prod`). So each format can represent two filepaths.
 
-Sometimes, we can generalize each format to represent more filepaths by using more than one `%s`. For instance, a format like this: `data/encoding/tfs/kw-tfs-full-%s-glove50-lag10k-25/*/*_%s.csv` contains two `%s`, where the first one can be replaced by `sid` and the second one by `keys`.
+Sometimes, we can generalize each format to represent more filepaths by using more than one `%s`. For instance, a format like this: `data/encoding/tfs/kw-tfs-full-%s-glove50-lag10k-25/*/*_%s.csv` contains two `%s`, where the first one can be replaced by any `sid` and the second one by any `keys`.
 
 ___
 ### labels
