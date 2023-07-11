@@ -32,6 +32,7 @@ The significant electrodes are specified in the following two arguments. __`SIG_
 - When providing sig elec files, provide them in the (sid keys) combination order. For instance, if `sid = 625 676` and `keys = comp prod`, then sig elec files should be in this order: (625 comp) (625 prod) (676 comp) (676 prod)
   - Here, the number of sig elec files should equal to # of `sid` * # of `keys`
 - Alternatively, generalize sig files by using `%s` as placeholders for subject ids
+  - Here, the number of sig elec files should equal to # of `keys`
 
 
 ```
