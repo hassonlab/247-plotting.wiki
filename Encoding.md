@@ -30,14 +30,14 @@ plot-encoding:
 	python scripts/tfsplt_encoding.py \
 		--sid 625 676 7170 798 \
 		--formats \
-			'data/encoding/tfs/20230227-gpt2-preds/kw-tfs-full-625-glove50-lag10k-25-gpt2-xl-prob/*/*_%s.csv' \
-			'data/encoding/tfs/20230227-gpt2-preds/kw-tfs-full-625-glove50-lag10k-25-gpt2-xl-improb/*/*_%s.csv' \
-			'data/encoding/tfs/20230227-gpt2-preds/kw-tfs-full-676-glove50-lag10k-25-gpt2-xl-prob/*/*_%s.csv' \
-			'data/encoding/tfs/20230227-gpt2-preds/kw-tfs-full-676-glove50-lag10k-25-gpt2-xl-improb/*/*_%s.csv' \
-			'data/encoding/tfs/20230227-gpt2-preds/kw-tfs-full-7170-glove50-lag10k-25-gpt2-xl-prob/*/*_%s.csv' \
-			'data/encoding/tfs/20230227-gpt2-preds/kw-tfs-full-7170-glove50-lag10k-25-gpt2-xl-improb/*/*_%s.csv' \
-			'data/encoding/tfs/20230227-gpt2-preds/kw-tfs-full-798-glove50-lag10k-25-gpt2-xl-prob/*/*_%s.csv' \
-			'data/encoding/tfs/20230227-gpt2-preds/kw-tfs-full-798-glove50-lag10k-25-gpt2-xl-improb/*/*_%s.csv' \
+			'/projects/HASSON/247/ken-encoding/demo/20230227-gpt2-preds/kw-tfs-full-625-glove50-lag10k-25-gpt2-xl-prob/*/*_%s.csv' \
+			'/projects/HASSON/247/ken-encoding/demo/20230227-gpt2-preds/kw-tfs-full-625-glove50-lag10k-25-gpt2-xl-improb/*/*_%s.csv' \
+			'/projects/HASSON/247/ken-encoding/demo/20230227-gpt2-preds/kw-tfs-full-676-glove50-lag10k-25-gpt2-xl-prob/*/*_%s.csv' \
+			'/projects/HASSON/247/ken-encoding/demo/20230227-gpt2-preds/kw-tfs-full-676-glove50-lag10k-25-gpt2-xl-improb/*/*_%s.csv' \
+			'/projects/HASSON/247/ken-encoding/demo/20230227-gpt2-preds/kw-tfs-full-7170-glove50-lag10k-25-gpt2-xl-prob/*/*_%s.csv' \
+			'/projects/HASSON/247/ken-encoding/demo/20230227-gpt2-preds/kw-tfs-full-7170-glove50-lag10k-25-gpt2-xl-improb/*/*_%s.csv' \
+			'/projects/HASSON/247/ken-encoding/demo/20230227-gpt2-preds/kw-tfs-full-798-glove50-lag10k-25-gpt2-xl-prob/*/*_%s.csv' \
+			'/projects/HASSON/247/ken-encoding/demo/20230227-gpt2-preds/kw-tfs-full-798-glove50-lag10k-25-gpt2-xl-improb/*/*_%s.csv' \
 		--labels prob improb prob improb prob improb prob improb \
 		--keys comp prod \
 		--sig-elec-file-dir $(SIG_FN_DIR)\
@@ -78,8 +78,8 @@ plot-encoding:
 	python scripts/tfsplt_encoding.py \
 		--sid 625 676 7170 798 \
 		--formats \
-			'data/encoding/tfs/20230227-gpt2-preds/kw-tfs-full-%s-glove50-lag10k-25-gpt2-xl-prob/*/*_%s.csv' \
-			'data/encoding/tfs/20230227-gpt2-preds/kw-tfs-full-%s-glove50-lag10k-25-gpt2-xl-improb/*/*_%s.csv' \
+			'/projects/HASSON/247/ken-encoding/demo/20230227-gpt2-preds/kw-tfs-full-%s-glove50-lag10k-25-gpt2-xl-prob/*/*_%s.csv' \
+			'/projects/HASSON/247/ken-encoding/demo/20230227-gpt2-preds/kw-tfs-full-%s-glove50-lag10k-25-gpt2-xl-improb/*/*_%s.csv' \
 		--labels prob improb \
 		--keys comp prod \
 		--sig-elec-file-dir $(SIG_FN_DIR)\
