@@ -1,14 +1,13 @@
+#### Explanation
+
 Script: __`tfsplt_encoding.py`__
 
 Makefile target: __`plot-encoding`__
 
 This is the main plotting script. It can plot different line colors, line styles, horizontal __or__ vertical subplots.
 
-When plotting encoding, besides the usual arguments, you need to provide a list of `formats`, each would be a string representing a filepath. These formats would be the encoding results you want to plot. You also need to provide a list of `labels`, one label for each format. These would be the legend you want on the encoding plot.
-
-For `keys`, we usually provide `comp` for podcast and `comp prod` for 247.
-
-For `outfile`, provide the name of the pdf to store plotting results.
+___
+#### Example
 
 Below is a full example of a Makefile target and its arguments. Here, we are plotting the probable/improbable results using glove embeddings for all subjects. We split into subplots by `keys` (comprehension and production). Lines are colored by `labels` and styled by `keys`
 
