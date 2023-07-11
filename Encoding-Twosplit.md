@@ -1,17 +1,20 @@
+### Explanation
+
 Script: __`tfsplt_encoding-twosplit.py`__
 
 Makefile target: __`plot-encoding-twosplit`__
 
 This is the plotting script for encoding results with two splits. It can plot different line colors, line styles, horizontal and vertical subplots.
 
-When plotting encoding two-split, besides the usual arguments, you need to provide a list of `formats`, each would be a string representing a filepath. These formats would be the encoding results you want to plot. You also need to provide a list of `keys`. Each `key` should can contain three parts for different types of labeling.
+When plotting encoding two-split, You also need to provide a list of `keys`, the same length as `formats`. Each `key` should contain three parts/labels for different types of labeling. The first part should always be `comp` or `prod`. The second and third part can be whatever
 
-For `--lc-by` and `--ls-by`, provide an integer, which is the index of the key. For instance, if you provide `--lc-by 0`, the encoding plot lines are colored by the first part of the `key`.
+For `--lc-by` and `--ls-by`, provide an integer, which is the index of the key. For instance, if you provide `--lc-by 0`, the encoding plot lines are colored by the first part/label of the `key`.
 
-For `--split-hor` and `--split-ver`, provide an integer, which is the index of the key. For instance, if you provide `--split-hor 1`, the encoding plots are split horizontally by the second part of the `key`.
+For `--split-hor` and `--split-ver`, provide an integer, which is the index of the key. For instance, if you provide `--split-hor 1`, the encoding plots are split horizontally by the second part/label of the `key`.
 
-For `outfile`, provide the name of the pdf to store plotting results.
 
+___
+### Example
 Below is a full example of a Makefile target and its arguments. Here, we are plotting the glove concatenation encoding results for all subjects. We split the plots horizontally by the second part of the key: comprehension and production, and vertically by the third part of the key: pca and no-pca. Lines are colored by different concatenation types and styled by comprehension and production.
 
 ```
