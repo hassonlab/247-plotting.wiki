@@ -17,4 +17,6 @@
   - [Encoding-Layers Example](https://github.com/hassonlab/247-plotting/wiki/Encoding-Layers)
   - [Encoding-Twosplit Example](https://github.com/hassonlab/247-plotting/wiki/Encoding-Twosplit)
 
+- [Encoding Color Maps](https://github.com/hassonlab/247-plotting/wiki/Encoding-Color-Maps)
+
 ### Brainmap
