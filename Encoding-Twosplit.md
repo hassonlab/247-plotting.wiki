@@ -35,167 +35,47 @@ plot-encoding-twosplit:
 	python scripts/tfsplt_encoding-twosplit.py \
 		--sid 625 676 7170 798 \
 		--formats \
-			'data/encoding/tfs/stock-glove/kw-tfs-full-625-glove50-lag2k-25-all/*/*_%s.csv' \
-			'data/encoding/tfs/stock-glove/kw-tfs-full-625-glove50-lag2k-25-all/*/*_%s.csv' \
-			'data/encoding/tfs/stock-glove/kw-tfs-full-625-glove50-lag2k-25-all-concat-emb/*/*_%s.csv' \
-			'data/encoding/tfs/stock-glove/kw-tfs-full-625-glove50-lag2k-25-all-concat-emb/*/*_%s.csv' \
-			'data/encoding/tfs/stock-glove/kw-tfs-full-625-glove50-lag2k-25-all-concat-emb2/*/*_%s.csv' \
-			'data/encoding/tfs/stock-glove/kw-tfs-full-625-glove50-lag2k-25-all-concat-emb2/*/*_%s.csv' \
-			'data/encoding/tfs/stock-glove/kw-tfs-full-625-glove50-lag2k-25-all-concat-emb3/*/*_%s.csv' \
-			'data/encoding/tfs/stock-glove/kw-tfs-full-625-glove50-lag2k-25-all-concat-emb3/*/*_%s.csv' \
-			'data/encoding/tfs/stock-glove/kw-tfs-full-625-glove50-lag2k-25-all-concat-emb4/*/*_%s.csv' \
-			'data/encoding/tfs/stock-glove/kw-tfs-full-625-glove50-lag2k-25-all-concat-emb4/*/*_%s.csv' \
-			'data/encoding/tfs/stock-glove/kw-tfs-full-625-glove50-lag2k-25-all/*/*_%s.csv' \
-			'data/encoding/tfs/stock-glove/kw-tfs-full-625-glove50-lag2k-25-all/*/*_%s.csv' \
-			'data/encoding/tfs/stock-glove/kw-tfs-full-625-glove50-lag2k-25-all-concat-emb-nopca/*/*_%s.csv' \
-			'data/encoding/tfs/stock-glove/kw-tfs-full-625-glove50-lag2k-25-all-concat-emb-nopca/*/*_%s.csv' \
-			'data/encoding/tfs/stock-glove/kw-tfs-full-625-glove50-lag2k-25-all-concat-emb2-nopca/*/*_%s.csv' \
-			'data/encoding/tfs/stock-glove/kw-tfs-full-625-glove50-lag2k-25-all-concat-emb2-nopca/*/*_%s.csv' \
-			'data/encoding/tfs/stock-glove/kw-tfs-full-625-glove50-lag2k-25-all-concat-emb3-nopca/*/*_%s.csv' \
-			'data/encoding/tfs/stock-glove/kw-tfs-full-625-glove50-lag2k-25-all-concat-emb3-nopca/*/*_%s.csv' \
-			'data/encoding/tfs/stock-glove/kw-tfs-full-625-glove50-lag2k-25-all-concat-emb4-nopca/*/*_%s.csv' \
-			'data/encoding/tfs/stock-glove/kw-tfs-full-625-glove50-lag2k-25-all-concat-emb4-nopca/*/*_%s.csv' \
-			'data/encoding/tfs/stock-glove/kw-tfs-full-676-glove50-lag2k-25-all/*/*_%s.csv' \
-			'data/encoding/tfs/stock-glove/kw-tfs-full-676-glove50-lag2k-25-all/*/*_%s.csv' \
-			'data/encoding/tfs/stock-glove/kw-tfs-full-676-glove50-lag2k-25-all-concat-emb/*/*_%s.csv' \
-			'data/encoding/tfs/stock-glove/kw-tfs-full-676-glove50-lag2k-25-all-concat-emb/*/*_%s.csv' \
-			'data/encoding/tfs/stock-glove/kw-tfs-full-676-glove50-lag2k-25-all-concat-emb2/*/*_%s.csv' \
-			'data/encoding/tfs/stock-glove/kw-tfs-full-676-glove50-lag2k-25-all-concat-emb2/*/*_%s.csv' \
-			'data/encoding/tfs/stock-glove/kw-tfs-full-676-glove50-lag2k-25-all-concat-emb3/*/*_%s.csv' \
-			'data/encoding/tfs/stock-glove/kw-tfs-full-676-glove50-lag2k-25-all-concat-emb3/*/*_%s.csv' \
-			'data/encoding/tfs/stock-glove/kw-tfs-full-676-glove50-lag2k-25-all-concat-emb4/*/*_%s.csv' \
-			'data/encoding/tfs/stock-glove/kw-tfs-full-676-glove50-lag2k-25-all-concat-emb4/*/*_%s.csv' \
-			'data/encoding/tfs/stock-glove/kw-tfs-full-676-glove50-lag2k-25-all/*/*_%s.csv' \
-			'data/encoding/tfs/stock-glove/kw-tfs-full-676-glove50-lag2k-25-all/*/*_%s.csv' \
-			'data/encoding/tfs/stock-glove/kw-tfs-full-676-glove50-lag2k-25-all-concat-emb-nopca/*/*_%s.csv' \
-			'data/encoding/tfs/stock-glove/kw-tfs-full-676-glove50-lag2k-25-all-concat-emb-nopca/*/*_%s.csv' \
-			'data/encoding/tfs/stock-glove/kw-tfs-full-676-glove50-lag2k-25-all-concat-emb2-nopca/*/*_%s.csv' \
-			'data/encoding/tfs/stock-glove/kw-tfs-full-676-glove50-lag2k-25-all-concat-emb2-nopca/*/*_%s.csv' \
-			'data/encoding/tfs/stock-glove/kw-tfs-full-676-glove50-lag2k-25-all-concat-emb3-nopca/*/*_%s.csv' \
-			'data/encoding/tfs/stock-glove/kw-tfs-full-676-glove50-lag2k-25-all-concat-emb3-nopca/*/*_%s.csv' \
-			'data/encoding/tfs/stock-glove/kw-tfs-full-676-glove50-lag2k-25-all-concat-emb4-nopca/*/*_%s.csv' \
-			'data/encoding/tfs/stock-glove/kw-tfs-full-676-glove50-lag2k-25-all-concat-emb4-nopca/*/*_%s.csv' \
-			'data/encoding/tfs/stock-glove/kw-tfs-full-7170-glove50-lag2k-25-all/*/*_%s.csv' \
-			'data/encoding/tfs/stock-glove/kw-tfs-full-7170-glove50-lag2k-25-all/*/*_%s.csv' \
-			'data/encoding/tfs/stock-glove/kw-tfs-full-7170-glove50-lag2k-25-all-concat-emb/*/*_%s.csv' \
-			'data/encoding/tfs/stock-glove/kw-tfs-full-7170-glove50-lag2k-25-all-concat-emb/*/*_%s.csv' \
-			'data/encoding/tfs/stock-glove/kw-tfs-full-7170-glove50-lag2k-25-all-concat-emb2/*/*_%s.csv' \
-			'data/encoding/tfs/stock-glove/kw-tfs-full-7170-glove50-lag2k-25-all-concat-emb2/*/*_%s.csv' \
-			'data/encoding/tfs/stock-glove/kw-tfs-full-7170-glove50-lag2k-25-all-concat-emb3/*/*_%s.csv' \
-			'data/encoding/tfs/stock-glove/kw-tfs-full-7170-glove50-lag2k-25-all-concat-emb3/*/*_%s.csv' \
-			'data/encoding/tfs/stock-glove/kw-tfs-full-7170-glove50-lag2k-25-all-concat-emb4/*/*_%s.csv' \
-			'data/encoding/tfs/stock-glove/kw-tfs-full-7170-glove50-lag2k-25-all-concat-emb4/*/*_%s.csv' \
-			'data/encoding/tfs/stock-glove/kw-tfs-full-7170-glove50-lag2k-25-all/*/*_%s.csv' \
-			'data/encoding/tfs/stock-glove/kw-tfs-full-7170-glove50-lag2k-25-all/*/*_%s.csv' \
-			'data/encoding/tfs/stock-glove/kw-tfs-full-7170-glove50-lag2k-25-all-concat-emb-nopca/*/*_%s.csv' \
-			'data/encoding/tfs/stock-glove/kw-tfs-full-7170-glove50-lag2k-25-all-concat-emb-nopca/*/*_%s.csv' \
-			'data/encoding/tfs/stock-glove/kw-tfs-full-7170-glove50-lag2k-25-all-concat-emb2-nopca/*/*_%s.csv' \
-			'data/encoding/tfs/stock-glove/kw-tfs-full-7170-glove50-lag2k-25-all-concat-emb2-nopca/*/*_%s.csv' \
-			'data/encoding/tfs/stock-glove/kw-tfs-full-7170-glove50-lag2k-25-all-concat-emb3-nopca/*/*_%s.csv' \
-			'data/encoding/tfs/stock-glove/kw-tfs-full-7170-glove50-lag2k-25-all-concat-emb3-nopca/*/*_%s.csv' \
-			'data/encoding/tfs/stock-glove/kw-tfs-full-7170-glove50-lag2k-25-all-concat-emb4-nopca/*/*_%s.csv' \
-			'data/encoding/tfs/stock-glove/kw-tfs-full-7170-glove50-lag2k-25-all-concat-emb4-nopca/*/*_%s.csv' \
-			'data/encoding/tfs/stock-glove/kw-tfs-full-798-glove50-lag2k-25-all/*/*_%s.csv' \
-			'data/encoding/tfs/stock-glove/kw-tfs-full-798-glove50-lag2k-25-all/*/*_%s.csv' \
-			'data/encoding/tfs/stock-glove/kw-tfs-full-798-glove50-lag2k-25-all-concat-emb/*/*_%s.csv' \
-			'data/encoding/tfs/stock-glove/kw-tfs-full-798-glove50-lag2k-25-all-concat-emb/*/*_%s.csv' \
-			'data/encoding/tfs/stock-glove/kw-tfs-full-798-glove50-lag2k-25-all-concat-emb2/*/*_%s.csv' \
-			'data/encoding/tfs/stock-glove/kw-tfs-full-798-glove50-lag2k-25-all-concat-emb2/*/*_%s.csv' \
-			'data/encoding/tfs/stock-glove/kw-tfs-full-798-glove50-lag2k-25-all-concat-emb3/*/*_%s.csv' \
-			'data/encoding/tfs/stock-glove/kw-tfs-full-798-glove50-lag2k-25-all-concat-emb3/*/*_%s.csv' \
-			'data/encoding/tfs/stock-glove/kw-tfs-full-798-glove50-lag2k-25-all-concat-emb4/*/*_%s.csv' \
-			'data/encoding/tfs/stock-glove/kw-tfs-full-798-glove50-lag2k-25-all-concat-emb4/*/*_%s.csv' \
-			'data/encoding/tfs/stock-glove/kw-tfs-full-798-glove50-lag2k-25-all/*/*_%s.csv' \
-			'data/encoding/tfs/stock-glove/kw-tfs-full-798-glove50-lag2k-25-all/*/*_%s.csv' \
-			'data/encoding/tfs/stock-glove/kw-tfs-full-798-glove50-lag2k-25-all-concat-emb-nopca/*/*_%s.csv' \
-			'data/encoding/tfs/stock-glove/kw-tfs-full-798-glove50-lag2k-25-all-concat-emb-nopca/*/*_%s.csv' \
-			'data/encoding/tfs/stock-glove/kw-tfs-full-798-glove50-lag2k-25-all-concat-emb2-nopca/*/*_%s.csv' \
-			'data/encoding/tfs/stock-glove/kw-tfs-full-798-glove50-lag2k-25-all-concat-emb2-nopca/*/*_%s.csv' \
-			'data/encoding/tfs/stock-glove/kw-tfs-full-798-glove50-lag2k-25-all-concat-emb3-nopca/*/*_%s.csv' \
-			'data/encoding/tfs/stock-glove/kw-tfs-full-798-glove50-lag2k-25-all-concat-emb3-nopca/*/*_%s.csv' \
-			'data/encoding/tfs/stock-glove/kw-tfs-full-798-glove50-lag2k-25-all-concat-emb4-nopca/*/*_%s.csv' \
-			'data/encoding/tfs/stock-glove/kw-tfs-full-798-glove50-lag2k-25-all-concat-emb4-nopca/*/*_%s.csv' \
+			'data/encoding/tfs/stock-glove/kw-tfs-full-%s-glove50-lag2k-25-all/*/*_%s.csv' \
+			'data/encoding/tfs/stock-glove/kw-tfs-full-%s-glove50-lag2k-25-all/*/*_%s.csv' \
+			'data/encoding/tfs/stock-glove/kw-tfs-full-%s-glove50-lag2k-25-all-concat-emb/*/*_%s.csv' \
+			'data/encoding/tfs/stock-glove/kw-tfs-full-%s-glove50-lag2k-25-all-concat-emb/*/*_%s.csv' \
+			'data/encoding/tfs/stock-glove/kw-tfs-full-%s-glove50-lag2k-25-all-concat-emb2/*/*_%s.csv' \
+			'data/encoding/tfs/stock-glove/kw-tfs-full-%s-glove50-lag2k-25-all-concat-emb2/*/*_%s.csv' \
+			'data/encoding/tfs/stock-glove/kw-tfs-full-%s-glove50-lag2k-25-all-concat-emb3/*/*_%s.csv' \
+			'data/encoding/tfs/stock-glove/kw-tfs-full-%s-glove50-lag2k-25-all-concat-emb3/*/*_%s.csv' \
+			'data/encoding/tfs/stock-glove/kw-tfs-full-%s-glove50-lag2k-25-all-concat-emb4/*/*_%s.csv' \
+			'data/encoding/tfs/stock-glove/kw-tfs-full-%s-glove50-lag2k-25-all-concat-emb4/*/*_%s.csv' \
+			'data/encoding/tfs/stock-glove/kw-tfs-full-%s-glove50-lag2k-25-all/*/*_%s.csv' \
+			'data/encoding/tfs/stock-glove/kw-tfs-full-%s-glove50-lag2k-25-all/*/*_%s.csv' \
+			'data/encoding/tfs/stock-glove/kw-tfs-full-%s-glove50-lag2k-25-all-concat-emb-nopca/*/*_%s.csv' \
+			'data/encoding/tfs/stock-glove/kw-tfs-full-%s-glove50-lag2k-25-all-concat-emb-nopca/*/*_%s.csv' \
+			'data/encoding/tfs/stock-glove/kw-tfs-full-%s-glove50-lag2k-25-all-concat-emb2-nopca/*/*_%s.csv' \
+			'data/encoding/tfs/stock-glove/kw-tfs-full-%s-glove50-lag2k-25-all-concat-emb2-nopca/*/*_%s.csv' \
+			'data/encoding/tfs/stock-glove/kw-tfs-full-%s-glove50-lag2k-25-all-concat-emb3-nopca/*/*_%s.csv' \
+			'data/encoding/tfs/stock-glove/kw-tfs-full-%s-glove50-lag2k-25-all-concat-emb3-nopca/*/*_%s.csv' \
+			'data/encoding/tfs/stock-glove/kw-tfs-full-%s-glove50-lag2k-25-all-concat-emb4-nopca/*/*_%s.csv' \
+			'data/encoding/tfs/stock-glove/kw-tfs-full-%s-glove50-lag2k-25-all-concat-emb4-nopca/*/*_%s.csv' \
 		--keys \
-			'glove-n comp pca' \
-			'glove-n prod pca' \
-			'glove-n+1 comp pca' \
-			'glove-n+1 prod pca' \
-			'glove-n+2 comp pca' \
-			'glove-n+2 prod pca' \
-			'glove-n+3 comp pca' \
-			'glove-n+3 prod pca' \
-			'glove-n+4 comp pca' \
-			'glove-n+4 prod pca' \
-			'glove-n comp no-pca' \
-			'glove-n prod no-pca' \
-			'glove-n+1 comp no-pca' \
-			'glove-n+1 prod no-pca' \
-			'glove-n+2 comp no-pca' \
-			'glove-n+2 prod no-pca' \
-			'glove-n+3 comp no-pca' \
-			'glove-n+3 prod no-pca' \
-			'glove-n+4 comp no-pca' \
-			'glove-n+4 prod no-pca' \
-			'glove-n comp pca' \
-			'glove-n prod pca' \
-			'glove-n+1 comp pca' \
-			'glove-n+1 prod pca' \
-			'glove-n+2 comp pca' \
-			'glove-n+2 prod pca' \
-			'glove-n+3 comp pca' \
-			'glove-n+3 prod pca' \
-			'glove-n+4 comp pca' \
-			'glove-n+4 prod pca' \
-			'glove-n comp no-pca' \
-			'glove-n prod no-pca' \
-			'glove-n+1 comp no-pca' \
-			'glove-n+1 prod no-pca' \
-			'glove-n+2 comp no-pca' \
-			'glove-n+2 prod no-pca' \
-			'glove-n+3 comp no-pca' \
-			'glove-n+3 prod no-pca' \
-			'glove-n+4 comp no-pca' \
-			'glove-n+4 prod no-pca' \
-			'glove-n comp pca' \
-			'glove-n prod pca' \
-			'glove-n+1 comp pca' \
-			'glove-n+1 prod pca' \
-			'glove-n+2 comp pca' \
-			'glove-n+2 prod pca' \
-			'glove-n+3 comp pca' \
-			'glove-n+3 prod pca' \
-			'glove-n+4 comp pca' \
-			'glove-n+4 prod pca' \
-			'glove-n comp no-pca' \
-			'glove-n prod no-pca' \
-			'glove-n+1 comp no-pca' \
-			'glove-n+1 prod no-pca' \
-			'glove-n+2 comp no-pca' \
-			'glove-n+2 prod no-pca' \
-			'glove-n+3 comp no-pca' \
-			'glove-n+3 prod no-pca' \
-			'glove-n+4 comp no-pca' \
-			'glove-n+4 prod no-pca' \
-			'glove-n comp pca' \
-			'glove-n prod pca' \
-			'glove-n+1 comp pca' \
-			'glove-n+1 prod pca' \
-			'glove-n+2 comp pca' \
-			'glove-n+2 prod pca' \
-			'glove-n+3 comp pca' \
-			'glove-n+3 prod pca' \
-			'glove-n+4 comp pca' \
-			'glove-n+4 prod pca' \
-			'glove-n comp no-pca' \
-			'glove-n prod no-pca' \
-			'glove-n+1 comp no-pca' \
-			'glove-n+1 prod no-pca' \
-			'glove-n+2 comp no-pca' \
-			'glove-n+2 prod no-pca' \
-			'glove-n+3 comp no-pca' \
-			'glove-n+3 prod no-pca' \
-			'glove-n+4 comp no-pca' \
-			'glove-n+4 prod no-pca' \
+			'comp glove-n pca' \
+			'prod glove-n pca' \
+			'comp glove-n+1 pca' \
+			'prod glove-n+1 pca' \
+			'comp glove-n+2 pca' \
+			'prod glove-n+2 pca' \
+			'comp glove-n+3 pca' \
+			'prod glove-n+3 pca' \
+			'comp glove-n+4 pca' \
+			'prod glove-n+4 pca' \
+			'comp glove-n no-pca' \
+			'prod glove-n no-pca' \
+			'comp glove-n+1 no-pca' \
+			'prod glove-n+1 no-pca' \
+			'comp glove-n+2 no-pca' \
+			'prod glove-n+2 no-pca' \
+			'comp glove-n+3 no-pca' \
+			'prod glove-n+3 no-pca' \
+			'comp glove-n+4 no-pca' \
+			'prod glove-n+4 no-pca' \
 		--sig-elec-file-dir $(SIG_FN_DIR)\
 		$(SIG_FN) \
 		--fig-size $(FIG_SZ) \
@@ -205,9 +85,9 @@ plot-encoding-twosplit:
 		$(LAG_TKS) \
 		$(LG_TK_LABLS) \
 		--y-vals-limit $(Y_LIMIT) \
-		--lc-by 0 \
-		--ls-by 1 \
-		--split-hor 1 \
+		--lc-by 1 \
+		--ls-by 0 \
+		--split-hor 0 \
 		--split-ver 2 \
 		--outfile results/figures/tfs-glove-concat-twosplit.pdf
 	rsync -av results/figures/ ~/tigress/247-encoding-results/
