@@ -35,26 +35,26 @@ plot-encoding-twosplit:
 	python scripts/tfsplt_encoding-twosplit.py \
 		--sid 625 676 7170 798 \
 		--formats \
-			'data/encoding/tfs/stock-glove/kw-tfs-full-%s-glove50-lag2k-25-all/*/*_%s.csv' \
-			'data/encoding/tfs/stock-glove/kw-tfs-full-%s-glove50-lag2k-25-all/*/*_%s.csv' \
-			'data/encoding/tfs/stock-glove/kw-tfs-full-%s-glove50-lag2k-25-all-concat-emb/*/*_%s.csv' \
-			'data/encoding/tfs/stock-glove/kw-tfs-full-%s-glove50-lag2k-25-all-concat-emb/*/*_%s.csv' \
-			'data/encoding/tfs/stock-glove/kw-tfs-full-%s-glove50-lag2k-25-all-concat-emb2/*/*_%s.csv' \
-			'data/encoding/tfs/stock-glove/kw-tfs-full-%s-glove50-lag2k-25-all-concat-emb2/*/*_%s.csv' \
-			'data/encoding/tfs/stock-glove/kw-tfs-full-%s-glove50-lag2k-25-all-concat-emb3/*/*_%s.csv' \
-			'data/encoding/tfs/stock-glove/kw-tfs-full-%s-glove50-lag2k-25-all-concat-emb3/*/*_%s.csv' \
-			'data/encoding/tfs/stock-glove/kw-tfs-full-%s-glove50-lag2k-25-all-concat-emb4/*/*_%s.csv' \
-			'data/encoding/tfs/stock-glove/kw-tfs-full-%s-glove50-lag2k-25-all-concat-emb4/*/*_%s.csv' \
-			'data/encoding/tfs/stock-glove/kw-tfs-full-%s-glove50-lag2k-25-all/*/*_%s.csv' \
-			'data/encoding/tfs/stock-glove/kw-tfs-full-%s-glove50-lag2k-25-all/*/*_%s.csv' \
-			'data/encoding/tfs/stock-glove/kw-tfs-full-%s-glove50-lag2k-25-all-concat-emb-nopca/*/*_%s.csv' \
-			'data/encoding/tfs/stock-glove/kw-tfs-full-%s-glove50-lag2k-25-all-concat-emb-nopca/*/*_%s.csv' \
-			'data/encoding/tfs/stock-glove/kw-tfs-full-%s-glove50-lag2k-25-all-concat-emb2-nopca/*/*_%s.csv' \
-			'data/encoding/tfs/stock-glove/kw-tfs-full-%s-glove50-lag2k-25-all-concat-emb2-nopca/*/*_%s.csv' \
-			'data/encoding/tfs/stock-glove/kw-tfs-full-%s-glove50-lag2k-25-all-concat-emb3-nopca/*/*_%s.csv' \
-			'data/encoding/tfs/stock-glove/kw-tfs-full-%s-glove50-lag2k-25-all-concat-emb3-nopca/*/*_%s.csv' \
-			'data/encoding/tfs/stock-glove/kw-tfs-full-%s-glove50-lag2k-25-all-concat-emb4-nopca/*/*_%s.csv' \
-			'data/encoding/tfs/stock-glove/kw-tfs-full-%s-glove50-lag2k-25-all-concat-emb4-nopca/*/*_%s.csv' \
+			'/projects/HASSON/247/ken-encoding/demo/stock-glove/kw-tfs-full-%s-glove50-lag2k-25-all/*/*_%s.csv' \
+			'/projects/HASSON/247/ken-encoding/demo/stock-glove/kw-tfs-full-%s-glove50-lag2k-25-all/*/*_%s.csv' \
+			'/projects/HASSON/247/ken-encoding/demo/stock-glove/kw-tfs-full-%s-glove50-lag2k-25-all-concat-emb/*/*_%s.csv' \
+			'/projects/HASSON/247/ken-encoding/demo/stock-glove/kw-tfs-full-%s-glove50-lag2k-25-all-concat-emb/*/*_%s.csv' \
+			'/projects/HASSON/247/ken-encoding/demo/stock-glove/kw-tfs-full-%s-glove50-lag2k-25-all-concat-emb2/*/*_%s.csv' \
+			'/projects/HASSON/247/ken-encoding/demo/stock-glove/kw-tfs-full-%s-glove50-lag2k-25-all-concat-emb2/*/*_%s.csv' \
+			'/projects/HASSON/247/ken-encoding/demo/stock-glove/kw-tfs-full-%s-glove50-lag2k-25-all-concat-emb3/*/*_%s.csv' \
+			'/projects/HASSON/247/ken-encoding/demo/stock-glove/kw-tfs-full-%s-glove50-lag2k-25-all-concat-emb3/*/*_%s.csv' \
+			'/projects/HASSON/247/ken-encoding/demo/stock-glove/kw-tfs-full-%s-glove50-lag2k-25-all-concat-emb4/*/*_%s.csv' \
+			'/projects/HASSON/247/ken-encoding/demo/stock-glove/kw-tfs-full-%s-glove50-lag2k-25-all-concat-emb4/*/*_%s.csv' \
+			'/projects/HASSON/247/ken-encoding/demo/stock-glove/kw-tfs-full-%s-glove50-lag2k-25-all/*/*_%s.csv' \
+			'/projects/HASSON/247/ken-encoding/demo/stock-glove/kw-tfs-full-%s-glove50-lag2k-25-all/*/*_%s.csv' \
+			'/projects/HASSON/247/ken-encoding/demo/stock-glove/kw-tfs-full-%s-glove50-lag2k-25-all-concat-emb-nopca/*/*_%s.csv' \
+			'/projects/HASSON/247/ken-encoding/demo/stock-glove/kw-tfs-full-%s-glove50-lag2k-25-all-concat-emb-nopca/*/*_%s.csv' \
+			'/projects/HASSON/247/ken-encoding/demo/stock-glove/kw-tfs-full-%s-glove50-lag2k-25-all-concat-emb2-nopca/*/*_%s.csv' \
+			'/projects/HASSON/247/ken-encoding/demo/stock-glove/kw-tfs-full-%s-glove50-lag2k-25-all-concat-emb2-nopca/*/*_%s.csv' \
+			'/projects/HASSON/247/ken-encoding/demo/stock-glove/kw-tfs-full-%s-glove50-lag2k-25-all-concat-emb3-nopca/*/*_%s.csv' \
+			'/projects/HASSON/247/ken-encoding/demo/stock-glove/kw-tfs-full-%s-glove50-lag2k-25-all-concat-emb3-nopca/*/*_%s.csv' \
+			'/projects/HASSON/247/ken-encoding/demo/stock-glove/kw-tfs-full-%s-glove50-lag2k-25-all-concat-emb4-nopca/*/*_%s.csv' \
+			'/projects/HASSON/247/ken-encoding/demo/stock-glove/kw-tfs-full-%s-glove50-lag2k-25-all-concat-emb4-nopca/*/*_%s.csv' \
 		--keys \
 			'comp glove-n pca' \
 			'prod glove-n pca' \
