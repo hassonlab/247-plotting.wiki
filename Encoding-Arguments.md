@@ -55,7 +55,7 @@ ___
 
 Lags is specified in several arguments
 
-- __`LAGS_PLT`__: lags to plot (should be the same as the number of lags for the encoding results in `formats`)
+- __`LAGS_PLT`__: lags from encoding (should be the same as the number of lags for the encoding results in `formats`)
 
 ```
 # Common Values
