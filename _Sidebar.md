@@ -19,3 +19,6 @@
 
 ### [Brainmap](https://github.com/hassonlab/247-plotting/wiki/Brain-Maps)
 - [Brainmap Arguments](https://github.com/hassonlab/247-plotting/wiki/Brainmap-Arguments)
+
+- Brainmap Examples
+  - [Brainmap-Max](https://github.com/hassonlab/247-plotting/wiki/Brainmap-Max)
