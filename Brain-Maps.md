@@ -1,1 +1,1 @@
-Brain maps
+Brain map plots of `results/encoding`, usually with left hemisphere brain surface plots and electrodes on top. Electrodes are colored by an effect (can be both gradient or categorical). The effect can be separated into different colorbars.
