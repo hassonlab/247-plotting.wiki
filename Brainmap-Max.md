@@ -19,7 +19,7 @@ plot-brainmap:
 	python scripts/tfsplt_brainmap.py \
 		--sid 625 676 7170 798 \
 		--formats \
-			'data/encoding/tfs/stock-glove/kw-tfs-full-%s-glove50-lag2k-25-all/*/*_%s.csv' \
+			'/projects/HASSON/247/ken-encoding/demo/stock-glove/kw-tfs-full-%s-glove50-lag2k-25-all/*/*_%s.csv' \
 		--effect max \
 		--keys comp prod \
 		--lags-plot $(LAGS_PLT) \
