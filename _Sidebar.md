@@ -18,3 +18,4 @@
 - [Encoding Color Maps](https://github.com/hassonlab/247-plotting/wiki/Encoding-Color-Maps)
 
 ### [Brainmap](https://github.com/hassonlab/247-plotting/wiki/Brain-Maps)
+- [Brainmap Arguments](https://github.com/hassonlab/247-plotting/wiki/Brainmap-Arguments)
