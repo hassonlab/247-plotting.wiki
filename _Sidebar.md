@@ -10,12 +10,14 @@
 ### [Encoding Plots](https://github.com/hassonlab/247-plotting/wiki/Encoding-Plots)
 - [Encoding Arguments](https://github.com/hassonlab/247-plotting/wiki/Encoding-Arguments)
 
+- [Encoding Color Maps](https://github.com/hassonlab/247-plotting/wiki/Encoding-Color-Maps)
+
 - [Encoding Examples](https://github.com/hassonlab/247-plotting/wiki/Other-Encoding)
   - [Encoding](https://github.com/hassonlab/247-plotting/wiki/Encoding)
   - [Encoding-Layers](https://github.com/hassonlab/247-plotting/wiki/Encoding-Layers)
   - [Encoding-Twosplit](https://github.com/hassonlab/247-plotting/wiki/Encoding-Twosplit)
 
-- [Encoding Color Maps](https://github.com/hassonlab/247-plotting/wiki/Encoding-Color-Maps)
+
 
 ### [Brainmap](https://github.com/hassonlab/247-plotting/wiki/Brain-Maps)
 - [Brainmap Arguments](https://github.com/hassonlab/247-plotting/wiki/Brainmap-Arguments)
