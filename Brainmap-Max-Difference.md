@@ -11,7 +11,7 @@ Below is a full example of a Makefile target and its arguments. Here, we are plo
 LAGS_PLT := {-5000..5000..25} # lag5k-25
 LAGS_SHOW := $(LAGS_PLT)
 SIG_FN_DIR := 'data/plotting/sig-elecs/20230413-whisper-paper'
-SIG_FN := --sig-elec-file tfs-sig-file-%s-whisper-en-last-0.01-comp.csv tfs-sig-file-%s-whisper-de-best-0.01-prod.csv
+SIG_FN := --sig-elec-file tfs-sig-file-%s-whisper-ende-outer-comp.csv tfs-sig-file-%s-whisper-ende-outer-prod.csv
 ```
 ```
 plot-brainmap:
