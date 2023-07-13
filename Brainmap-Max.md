@@ -4,9 +4,11 @@ Script: __`tfsplt_brainmap.py`__
 
 Makefile target: __`plot-brainmap`__
 
+For brainmap max plots, we provide `--effect max` and one format.
+
 ___
 ### Example
-Below is a full example of a Makefile target and its arguments. Here, we are plotting the glove encoding max correlations. We  use the default color gradient from red to yellow.
+Below is a full example of a Makefile target and its arguments. Here, we are plotting the glove encoding max correlations. We  use the default color gradient.
 ```
 LAGS_PLT := {-2000..2000..25} # lag2k-25
 LAGS_SHOW := $(LAGS_PLT)
