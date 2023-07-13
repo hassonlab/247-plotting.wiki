@@ -4,7 +4,7 @@ Script: __`tfsplt_brainmap.py`__
 
 Makefile target: __`plot-brainmap`__
 
-For brainmap max difference plots, we provide `--effect max-diff` and two formats. The difference is the max of the first format minus the max of the second format.
+For brainmap max correlation difference plots, we provide `--effect max-diff` and two formats. The difference is the max of the first format minus the max of the second format.
 
 ___
 ### Example
