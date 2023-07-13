@@ -22,3 +22,4 @@
 
 - Brainmap Examples
   - [Brainmap-Max](https://github.com/hassonlab/247-plotting/wiki/Brainmap-Max)
+  - [Brainmap-Max-Difference](https://github.com/hassonlab/247-plotting/wiki/Brainmap-Max-Difference)
