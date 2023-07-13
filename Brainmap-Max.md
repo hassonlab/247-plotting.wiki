@@ -4,7 +4,7 @@ Script: __`tfsplt_brainmap.py`__
 
 Makefile target: __`plot-brainmap`__
 
-For brainmap max plots, we provide `--effect max` and one format.
+For brainmap max correlation plots, we provide `--effect max` and one format.
 
 ___
 ### Example
