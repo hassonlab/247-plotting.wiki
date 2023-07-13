@@ -4,6 +4,8 @@ Script: __`tfsplt_brainmap.py`__
 
 Makefile target: __`plot-brainmap`__
 
+For brainmap max difference plots, we provide `--effect max-diff` and two formats. The difference is the max of the first format minus the max of the second format.
+
 ___
 ### Example
 Below is a full example of a Makefile target and its arguments. Here, we are plotting the whisper max encoding difference between encoder and decoder. We use the default color gradient (red for positive and blue for negative).
