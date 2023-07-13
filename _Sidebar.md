@@ -21,5 +21,5 @@
 - [Brainmap Arguments](https://github.com/hassonlab/247-plotting/wiki/Brainmap-Arguments)
 
 - [Brainmap Examples](https://github.com/hassonlab/247-plotting/wiki/Brain-Examples)
-  - [Brainmap-Max](https://github.com/hassonlab/247-plotting/wiki/Brainmap-Max)
-  - [Brainmap-Max-Difference](https://github.com/hassonlab/247-plotting/wiki/Brainmap-Max-Difference)
+  - [Default Brainmap-Max](https://github.com/hassonlab/247-plotting/wiki/Brainmap-Max)
+  - [Default Brainmap-Max-Diff](https://github.com/hassonlab/247-plotting/wiki/Brainmap-Max-Difference)
