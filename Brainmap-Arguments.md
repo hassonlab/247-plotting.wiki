@@ -16,8 +16,8 @@ ___
 The effects are specified as a string. The options are as follows:
 - `max`: for each electrode, take the maximum correlation across lags
 - `mean`: for each electrode, take the average correlation across lags
-- `max-difference`: for each electrode, take the difference of maximum correlation across lags between two encoding results, used for whisper paper
-- `area-difference`: for each electrode, take the difference of area under the curve across certain lags between two encoding results, used for probable/improbable
+- `max-diff`: for each electrode, take the difference of maximum correlation across lags between two encoding results, used for whisper paper
+- `area-diff`: for each electrode, take the difference of area under the curve across certain lags between two encoding results, used for probable/improbable
 
 ___
 ### formats
