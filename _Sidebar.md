@@ -25,5 +25,5 @@
 - [Brainmap Examples](https://github.com/hassonlab/247-plotting/wiki/Brain-Examples)
   - [Default 247 Brainmap-Max](https://github.com/hassonlab/247-plotting/wiki/Brainmap-247-Max)
   - [Default 247 Brainmap-Max-Diff](https://github.com/hassonlab/247-plotting/wiki/Brainmap-247-Max-Difference)
-  - [Default 247 Brainmap-Subjects](https://github.com/hassonlab/247-plotting/wiki/Brainmap-247-Subjects)
-  - [Default Podcast Brainmap-Subjects](https://github.com/hassonlab/247-plotting/wiki/Brainmap-Podcast-Subjects)
+  - [247 Subjects Brainmap](https://github.com/hassonlab/247-plotting/wiki/Brainmap-247-Subjects)
+  - [Podcast Subjects Brainmap](https://github.com/hassonlab/247-plotting/wiki/Brainmap-Podcast-Subjects)
