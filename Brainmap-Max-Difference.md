@@ -29,5 +29,5 @@ plot-brainmap:
 		--lags-show $(LAGS_SHOW) \
 		--sig-elec-file-dir $(SIG_FN_DIR) \
 		$(SIG_FN) \
-		--outfile fig_%s.png
+		--outfile whisper-ende-diff_%s.png
 ```
