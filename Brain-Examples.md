@@ -12,6 +12,6 @@ Here we provide several examples of brainmap plots using the __default__ or __cu
   - For max correlation differences, the colorscale titled `Δ corr pos` goes from ![color](https://placehold.co/15x15/fff8f0/fff8f0.png) to ![color](https://placehold.co/15x15/ff0000/ff0000.png) for positive values, the colorscale titled `Δ corr neg` goes from ![color](https://placehold.co/15x15/0000ff/0000ff.png) to ![color](https://placehold.co/15x15/f0f8ff/f0f8ff.png) for negative values
   - For area under the curve differences, the colorscale titled `area pos` goes from ![color](https://placehold.co/15x15/fff8f0/fff8f0.png) to ![color](https://placehold.co/15x15/ff0000/ff0000.png) for positive values, the colorscale titled `area neg` goes from ![color](https://placehold.co/15x15/0000ff/0000ff.png) to ![color](https://placehold.co/15x15/f0f8ff/f0f8ff.png) for negative values
 
-- __Subjects__: Run the `plot-brainmap-subjects` command from the Makefile.
+- __Subjects__: Run the `plot-brainmap-subjects` command from the Makefile. See more in examples.
 
 - __Customized__: Call the brainmap functions from our own script. This offers more freedom as we can provide self-defined colorscales and effect value ranges. However, we will have to write our own code for aggregating encoding results. We can call two different functions `make_brainmap` (higher level) and `plot_brainmap` (lower level). More explanations and examples in [tfsbrainmap.ipynb]()
