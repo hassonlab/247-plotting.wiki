@@ -6,7 +6,7 @@ Makefile target: __`plot-brainmap-subjects`__
 
 ___
 ### Example
-Below is a full example of a Makefile target and its arguments. Here, we are plotting the glove encoding electrodes colored by their subject. We  use the default color gradient.
+Below is a full example of a Makefile target and its arguments. Here, we are plotting the glove encoding significant electrodes colored by their subject. We  use the default color gradient.
 ```
 SIG_FN_DIR := 'data/plotting/sig-elecs/20230510-tfs-sig-file'
 SIG_FN := --sig-elec-file tfs-sig-file-glove-%s-comp.csv tfs-sig-file-glove-%s-prod.csv
