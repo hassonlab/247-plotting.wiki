@@ -13,6 +13,7 @@ ___
 ___
 #### Plotting Scripts (core scripts bolded)
 - __`tfsplt_brainmap.py`__: brainmap script
+- __`tfsplt_brainmap_cat.py`__: brainmap script
 - `tfsplt_colors-test.ipynb`: testing colors for encoding plots
 - __`tfsplt_encoding-layers.py`__: encoding script variant (two splits)
 - `tfsplt_encoding-twosplit.py`: encoding script variant (layers with colorbar) (max correlation across layers)
